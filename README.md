@@ -7,7 +7,7 @@
 | File | Description |
 |---|---|
 | `Bug Report .xlsx` | Bug reports (sheet 1) and release notes (sheet 2) |
-| Screenshots (`BUG-xxx.png`) | Evidence for each bug |
+| Screenshots | Evidence for each bug |
 
 ## Websites Tested
 
@@ -54,4 +54,4 @@ High: 3 · Medium: 7 · Low: 15
 | BUG-024 | OpenCart | Eco Tax label shows '(-2.00)' but $2.00 is added to the total | Low | Medium |
 | BUG-025 | OpenCart | Cart title shows weight '0.00kg' for a tablet | Low | Low |
 
-Full details (steps to reproduce, expected and actual results, status) are in the Excel file.
+
